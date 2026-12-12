@@ -3,13 +3,13 @@
   "manifestVersion": 2,
   "id": "flutter-dart",
   "name": "Flutter & Dart Tools",
-  "version": "0.4.0",
-  "description": "Dart syntax, Flutter run configurations from launch.json, hot reload, widget inspector, builds, project checks and Android emulator management in Orca.",
+  "version": "0.3.0",
+  "description": "Dart syntax, Flutter run configurations, hot reload, widget inspector, builds, project checks and Android emulator management in Orca.",
   "author": {
     "name": "eveetc",
     "url": "https://github.com/eveetc"
   },
-  "repository": "https://github.com/Ali1Ammar/flutter-dart-orca-plugin",
+  "repository": "https://github.com/eveetc/flutter-dart-orca-plugin",
   "license": "MIT",
   "icon": "assets/icon.png",
   "cover": {
